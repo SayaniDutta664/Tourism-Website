@@ -1,0 +1,153 @@
+*{
+    margin : 0;
+    padding : 0;
+}
+.container{
+    background-image:url('https://i.pinimg.com/736x/c7/53/d7/c753d7d26301f7c935928715867b55d7.jpg');
+    background-size : cover;
+    background-position: center;
+    height : 70vh;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    
+
+}
+.container h1{
+    color : white;
+    background-color: rgba(0, 0, 0, 0.682);
+    font-size: 42px;
+    padding: 50px;
+    border-radius: 10px;
+    
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding : 20px 40 px;
+}
+.col{
+    width : 50%;
+    padding : 25px;
+    display : flex;
+    flex-direction: column;
+   
+}
+.col img{
+    width : 50%;
+    margin: auto;
+}
+.col p{
+    text-align: bold;
+    font-size : 30px;
+    margin-top: 10px;
+}
+button{
+    width: 150px;
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(26, 112, 183, 0.984);
+    color: aliceblue;
+    
+}
+button:hover{
+    background-color: rgb(17, 148, 184);
+}
+.card{
+    width:17rem;
+    margin:10px;
+    box-shadow:0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 15px 15px 0 0;
+    
+    
+
+}
+.card img{
+    width:100%;
+    border-radius:7px 10px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+
+}
+.card body h3{
+    text-align: center;
+    font-size :22px;
+    margin: 5px 0;
+
+}
+.card-body p {
+     text-align: justify;
+    font-size :15px;
+
+}
+.card-body{
+    padding: 10px;
+}
+iframe{
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+li{
+    list-style: none;
+    padding: 5px 0;
+    font-size: 18px;
+}
+i{
+    color: rgb(43, 125, 226);
+    margin-right: 10px;
+    font-size: 22px;
+}
+.choose{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: auto;
+}
+.form-item{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+.form-item label{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.form-item input, .form-item textarea{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.bi-youtube{
+    color: red;
+    font-size: 30px;
+    margin:10px
+}
+.bi-facebook{
+    color: blue;
+    font-size: 30px;
+    margin:10px
+}
+.bi-linkedin{
+    color: rgb(0, 123, 182);
+    font-size: 30px;
+    margin:10px
+}
+#map {
+    margin-top: 20px;
+}
+    </style>
+</head>
+<body>
